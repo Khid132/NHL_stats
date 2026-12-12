@@ -1,4 +1,4 @@
-gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonName,points,plusMinus,powerPlayGoals,powerPlayPoints,gameWinningGoals,otGoals,shots,shifts,shorthandedPoints,shorthandedGoals,opponentAbbrev,pim,toi,season
+gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonName,points,plusMinus,powerPlayGoals,powerPlayPoints,gameWinningGoals,otGoals,shots,shifts,shorthandedGoals,shorthandedPoints,opponentAbbrev,pim,toi,season
 2025021296,MIN,H,2026-04-14,0,1,{'default': 'Wild'},{'default': 'Ducks'},1,1,0,0,0,0,3,14,0,0,ANA,0,13:34,2025
 2025021286,MIN,R,2026-04-13,0,1,{'default': 'Wild'},{'default': 'Blues'},1,-3,0,1,0,0,2,19,0,0,STL,0,19:34,2025
 2025021267,MIN,R,2026-04-11,0,0,{'default': 'Wild'},{'default': 'Predators'},0,0,0,0,0,0,3,17,0,0,NSH,0,16:46,2025
@@ -51,7 +51,7 @@ gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonN
 2025020399,MIN,H,2025-11-29,0,0,{'default': 'Wild'},{'default': 'Sabres'},0,1,0,0,0,0,1,19,0,0,BUF,0,17:28,2025
 2025020378,MIN,H,2025-11-28,0,0,{'default': 'Wild'},{'default': 'Avalanche'},0,-1,0,0,0,0,0,23,0,0,COL,0,19:33,2025
 2025020370,MIN,R,2025-11-26,0,1,{'default': 'Wild'},{'default': 'Blackhawks'},1,0,0,0,0,0,1,22,0,0,CHI,0,18:44,2025
-2025020348,MIN,R,2025-11-23,0,1,{'default': 'Wild'},{'default': 'Jets'},1,1,0,0,0,0,2,20,1,0,WPG,2,14:13,2025
+2025020348,MIN,R,2025-11-23,0,1,{'default': 'Wild'},{'default': 'Jets'},1,1,0,0,0,0,2,20,0,1,WPG,2,14:13,2025
 2025020332,MIN,R,2025-11-21,1,0,{'default': 'Wild'},{'default': 'Penguins'},1,2,0,0,0,0,1,19,0,0,PIT,0,15:06,2025
 2025020317,MIN,H,2025-11-19,0,0,{'default': 'Wild'},{'default': 'Hurricanes'},0,0,0,0,0,0,2,20,0,0,CAR,0,15:04,2025
 2025020298,MIN,H,2025-11-16,0,1,{'default': 'Wild'},{'default': 'Golden Knights'},1,1,0,0,0,0,0,24,0,0,VGK,0,16:48,2025
