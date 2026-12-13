@@ -1,4 +1,4 @@
-gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonName,points,plusMinus,powerPlayGoals,powerPlayPoints,gameWinningGoals,otGoals,shots,shifts,shorthandedGoals,shorthandedPoints,opponentAbbrev,pim,toi,season
+gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonName,points,plusMinus,powerPlayGoals,powerPlayPoints,gameWinningGoals,otGoals,shots,shifts,shorthandedPoints,shorthandedGoals,opponentAbbrev,pim,toi,season
 2025021306,VGK,H,2026-04-15,0,0,{'default': 'Golden Knights'},{'default': 'Kraken'},0,0,0,0,0,0,0,15,0,0,SEA,0,11:08,2025
 2025021290,VGK,H,2026-04-13,0,0,{'default': 'Golden Knights'},{'default': 'Jets'},0,0,0,0,0,0,1,15,0,0,WPG,0,11:25,2025
 2025021274,VGK,R,2026-04-11,0,0,{'default': 'Golden Knights'},{'default': 'Avalanche'},0,-1,0,0,0,0,1,17,0,0,COL,0,11:47,2025
@@ -38,7 +38,7 @@ gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonN
 2025020731,NSH,H,2026-01-13,0,0,{'default': 'Predators'},{'default': 'Oilers'},0,0,0,0,0,0,3,20,0,0,EDM,0,17:06,2025
 2025020713,NSH,H,2026-01-11,1,0,{'default': 'Predators'},{'default': 'Capitals'},1,1,0,0,0,0,2,20,0,0,WSH,0,16:16,2025
 2025020707,NSH,H,2026-01-10,0,0,{'default': 'Predators'},{'default': 'Blackhawks'},0,-1,0,0,0,0,2,16,0,0,CHI,2,11:20,2025
-2025020689,NSH,H,2026-01-08,0,1,{'default': 'Predators'},{'default': 'Islanders'},1,1,0,0,0,0,2,22,0,1,NYI,2,15:17,2025
+2025020689,NSH,H,2026-01-08,0,1,{'default': 'Predators'},{'default': 'Islanders'},1,1,0,0,0,0,2,22,1,0,NYI,2,15:17,2025
 2025020674,NSH,R,2026-01-06,0,0,{'default': 'Predators'},{'default': 'Oilers'},0,-2,0,0,0,0,2,22,0,0,EDM,0,16:35,2025
 2025020654,NSH,R,2026-01-03,0,0,{'default': 'Predators'},{'default': 'Flames'},0,1,0,0,0,0,1,23,0,0,CGY,5,17:33,2025
 2025020638,NSH,R,2026-01-01,0,0,{'default': 'Predators'},{'default': 'Kraken'},0,-1,0,0,0,0,2,19,0,0,SEA,0,13:36,2025
@@ -126,7 +126,7 @@ gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonN
 2024020166,NSH,H,2024-10-31,0,0,{'default': 'Predators'},{'default': 'Oilers'},0,-3,0,0,0,0,0,13,0,0,EDM,5,10:14,2024
 2024020141,NSH,R,2024-10-28,0,0,{'default': 'Predators'},{'default': 'Lightning'},0,0,0,0,0,0,0,17,0,0,TBL,0,14:53,2024
 2024020131,NSH,H,2024-10-26,1,0,{'default': 'Predators'},{'default': 'Blue Jackets'},1,2,0,0,0,0,2,21,0,0,CBJ,0,14:51,2024
-2024020120,NSH,R,2024-10-25,0,1,{'default': 'Predators'},{'default': 'Blackhawks'},1,0,0,0,0,0,2,21,0,1,CHI,2,12:51,2024
+2024020120,NSH,R,2024-10-25,0,1,{'default': 'Predators'},{'default': 'Blackhawks'},1,0,0,0,0,0,2,21,1,0,CHI,2,12:51,2024
 2024020101,NSH,H,2024-10-22,0,0,{'default': 'Predators'},{'default': 'Bruins'},0,0,0,0,0,0,1,17,0,0,BOS,2,11:46,2024
 2024020076,NSH,H,2024-10-19,0,0,{'default': 'Predators'},{'default': 'Red Wings'},0,-1,0,0,0,0,1,14,0,0,DET,2,9:29,2024
 2024020069,NSH,H,2024-10-17,0,0,{'default': 'Predators'},{'default': 'Oilers'},0,-3,0,0,0,0,2,18,0,0,EDM,2,10:56,2024
@@ -195,7 +195,7 @@ gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonN
 2023020331,NSH,H,2023-11-28,0,0,{'default': 'Predators'},{'default': 'Penguins'},0,-1,0,0,0,0,0,21,0,0,PIT,2,14:36,2023
 2023020319,NSH,H,2023-11-26,0,0,{'default': 'Predators'},{'default': 'Jets'},0,1,0,0,0,0,1,22,0,0,WPG,0,14:30,2023
 2023020297,NSH,R,2023-11-24,0,1,{'default': 'Predators'},{'default': 'Blues'},1,1,0,0,0,0,1,19,0,0,STL,0,13:56,2023
-2023020288,NSH,H,2023-11-22,0,1,{'default': 'Predators'},{'default': 'Flames'},1,0,0,0,0,0,3,20,0,1,CGY,0,14:11,2023
+2023020288,NSH,H,2023-11-22,0,1,{'default': 'Predators'},{'default': 'Flames'},1,0,0,0,0,0,3,20,1,0,CGY,0,14:11,2023
 2023020275,NSH,H,2023-11-20,0,1,{'default': 'Predators'},{'default': 'Avalanche'},1,1,0,0,0,0,0,17,0,0,COL,2,11:10,2023
 2023020256,NSH,H,2023-11-18,2,0,{'default': 'Predators'},{'default': 'Blackhawks'},2,1,0,0,1,0,3,20,0,0,CHI,0,13:12,2023
 2023020234,NSH,H,2023-11-14,0,0,{'default': 'Predators'},{'default': 'Ducks'},0,-1,0,0,0,0,0,16,0,0,ANA,0,11:57,2023
@@ -211,7 +211,7 @@ gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonN
 2023020053,NSH,R,2023-10-19,2,0,{'default': 'Predators'},{'default': 'Rangers'},2,2,0,0,1,0,2,22,0,0,NYR,2,15:43,2023
 2023020044,NSH,H,2023-10-17,0,0,{'default': 'Predators'},{'default': 'Oilers'},0,-1,0,0,0,0,1,17,0,0,EDM,5,9:47,2023
 2023020021,NSH,R,2023-10-14,0,0,{'default': 'Predators'},{'default': 'Bruins'},0,0,0,0,0,0,1,17,0,0,BOS,0,12:07,2023
-2023020015,NSH,H,2023-10-12,0,1,{'default': 'Predators'},{'default': 'Kraken'},1,1,0,0,0,0,2,17,0,1,SEA,0,13:55,2023
+2023020015,NSH,H,2023-10-12,0,1,{'default': 'Predators'},{'default': 'Kraken'},1,1,0,0,0,0,2,17,1,0,SEA,0,13:55,2023
 2023020001,NSH,R,2023-10-10,0,0,{'default': 'Predators'},{'default': 'Lightning'},0,0,0,0,0,0,1,17,0,0,TBL,0,12:52,2023
 2022021204,NSH,H,2023-04-01,0,0,{'default': 'Predators'},{'default': 'Blues'},0,0,0,0,0,0,1,6,0,0,STL,4,4:21,2022
 2022021192,NSH,R,2023-03-30,0,0,{'default': 'Predators'},{'default': 'Penguins'},0,0,0,0,0,0,0,24,0,0,PIT,0,16:34,2022
@@ -232,7 +232,7 @@ gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonN
 2022020975,NSH,R,2023-03-02,0,0,{'default': 'Predators'},{'default': 'Panthers'},0,0,0,0,0,0,1,20,0,0,FLA,0,17:55,2022
 2022020963,NSH,H,2023-02-28,0,0,{'default': 'Predators'},{'default': 'Penguins'},0,-1,0,0,0,0,0,19,0,0,PIT,2,11:41,2022
 2022020952,NSH,R,2023-02-26,0,0,{'default': 'Predators'},{'default': 'Coyotes'},0,0,0,0,0,0,1,24,0,0,ARI,2,16:16,2022
-2022020929,NSH,R,2023-02-23,0,1,{'default': 'Predators'},{'default': 'Sharks'},1,0,0,0,0,0,0,18,0,1,SJS,0,12:15,2022
+2022020929,NSH,R,2023-02-23,0,1,{'default': 'Predators'},{'default': 'Sharks'},1,0,0,0,0,0,0,18,1,0,SJS,0,12:15,2022
 2022020914,NSH,H,2023-02-21,1,0,{'default': 'Predators'},{'default': 'Canucks'},1,-1,0,0,0,0,2,18,0,0,VAN,0,14:55,2022
 2022020896,NSH,R,2023-02-19,0,0,{'default': 'Predators'},{'default': 'Wild'},0,1,0,0,0,0,0,13,0,0,MIN,0,11:28,2022
 2022020884,NSH,H,2023-02-18,0,0,{'default': 'Predators'},{'default': 'Panthers'},0,2,0,0,0,0,1,18,0,0,FLA,0,12:13,2022
@@ -249,7 +249,7 @@ gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonN
 2022020686,NSH,H,2023-01-14,0,0,{'default': 'Predators'},{'default': 'Sabres'},0,1,0,0,0,0,0,16,0,0,BUF,2,9:51,2022
 2022020664,NSH,R,2023-01-12,0,0,{'default': 'Predators'},{'default': 'Canadiens'},0,0,0,0,0,0,4,12,0,0,MTL,0,13:36,2022
 2022020574,NSH,R,2022-12-30,0,1,{'default': 'Predators'},{'default': 'Ducks'},1,0,0,0,0,0,0,16,0,0,ANA,0,13:18,2022
-2022020551,NSH,H,2022-12-27,0,1,{'default': 'Predators'},{'default': 'Stars'},1,1,0,0,0,0,0,18,0,1,DAL,0,13:05,2022
+2022020551,NSH,H,2022-12-27,0,1,{'default': 'Predators'},{'default': 'Stars'},1,1,0,0,0,0,0,18,1,0,DAL,0,13:05,2022
 2022020539,NSH,H,2022-12-23,0,0,{'default': 'Predators'},{'default': 'Avalanche'},0,0,0,0,0,0,5,16,0,0,COL,0,13:22,2022
 2022020521,NSH,R,2022-12-21,0,0,{'default': 'Predators'},{'default': 'Blackhawks'},0,0,0,0,0,0,2,18,0,0,CHI,0,11:46,2022
 2022020505,NSH,H,2022-12-19,0,0,{'default': 'Predators'},{'default': 'Oilers'},0,-1,0,0,0,0,0,17,0,0,EDM,2,13:52,2022
