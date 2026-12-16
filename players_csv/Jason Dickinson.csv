@@ -1,4 +1,4 @@
-gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonName,points,plusMinus,powerPlayGoals,powerPlayPoints,gameWinningGoals,otGoals,shots,shifts,shorthandedGoals,shorthandedPoints,opponentAbbrev,pim,toi,season
+gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonName,points,plusMinus,powerPlayGoals,powerPlayPoints,gameWinningGoals,otGoals,shots,shifts,shorthandedPoints,shorthandedGoals,opponentAbbrev,pim,toi,season
 2025021246,EDM,R,2026-04-08,0,0,{'default': 'Oilers'},{'default': 'Sharks'},0,0,0,0,0,0,0,15,0,0,SJS,0,12:06,2025
 2025021241,EDM,R,2026-04-07,0,1,{'default': 'Oilers'},{'default': 'Mammoth'},1,0,0,0,0,0,2,21,0,0,UTA,0,15:20,2025
 2025021218,EDM,H,2026-04-04,0,0,{'default': 'Oilers'},{'default': 'Golden Knights'},0,-1,0,0,0,0,1,20,0,0,VGK,0,13:59,2025
@@ -46,7 +46,7 @@ gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonN
 2025020520,CHI,R,2025-12-16,1,0,{'default': 'Blackhawks'},{'default': 'Maple Leafs'},1,0,0,0,0,0,2,28,1,1,TOR,0,17:41,2025
 2025020504,CHI,H,2025-12-13,0,0,{'default': 'Blackhawks'},{'default': 'Red Wings'},0,0,0,0,0,0,1,19,0,0,DET,0,14:28,2025
 2025020493,CHI,R,2025-12-12,0,0,{'default': 'Blackhawks'},{'default': 'Blues'},0,0,0,0,0,0,3,17,0,0,STL,0,13:56,2025
-2025020476,CHI,H,2025-12-10,0,1,{'default': 'Blackhawks'},{'default': 'Rangers'},1,1,0,0,0,0,0,19,0,1,NYR,2,15:27,2025
+2025020476,CHI,H,2025-12-10,0,1,{'default': 'Blackhawks'},{'default': 'Rangers'},1,1,0,0,0,0,0,19,1,0,NYR,2,15:27,2025
 2025020460,CHI,R,2025-12-07,0,0,{'default': 'Blackhawks'},{'default': 'Ducks'},0,-3,0,0,0,0,1,23,0,0,ANA,0,15:00,2025
 2025020449,CHI,R,2025-12-06,0,0,{'default': 'Blackhawks'},{'default': 'Kings'},0,-2,0,0,0,0,0,20,0,0,LAK,0,14:00,2025
 2025020435,CHI,R,2025-12-04,0,0,{'default': 'Blackhawks'},{'default': 'Kings'},0,0,0,0,0,0,2,22,0,0,LAK,0,17:52,2025
@@ -213,7 +213,7 @@ gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonN
 2022021211,CHI,H,2023-04-01,0,1,{'default': 'Blackhawks'},{'default': 'Devils'},1,0,0,0,0,0,1,21,0,0,NJD,0,15:30,2022
 2022021196,CHI,H,2023-03-30,0,0,{'default': 'Blackhawks'},{'default': 'Blues'},0,-1,0,0,0,0,2,19,0,0,STL,0,18:10,2022
 2022021182,CHI,H,2023-03-28,0,1,{'default': 'Blackhawks'},{'default': 'Stars'},1,-1,0,0,0,0,2,26,0,0,DAL,0,18:01,2022
-2022021168,CHI,H,2023-03-26,0,1,{'default': 'Blackhawks'},{'default': 'Canucks'},1,1,0,0,0,0,4,21,0,1,VAN,0,18:51,2022
+2022021168,CHI,H,2023-03-26,0,1,{'default': 'Blackhawks'},{'default': 'Canucks'},1,1,0,0,0,0,4,21,1,0,VAN,0,18:51,2022
 2022021155,CHI,R,2023-03-25,0,0,{'default': 'Blackhawks'},{'default': 'Wild'},0,-2,0,0,0,0,0,22,0,0,MIN,0,17:37,2022
 2022021135,CHI,R,2023-03-23,0,1,{'default': 'Blackhawks'},{'default': 'Capitals'},1,0,0,0,0,0,1,23,0,0,WSH,2,18:33,2022
 2022021117,CHI,R,2023-03-20,0,0,{'default': 'Blackhawks'},{'default': 'Avalanche'},0,0,0,0,0,0,2,21,0,0,COL,2,15:40,2022
@@ -242,7 +242,7 @@ gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonN
 2022020777,CHI,R,2023-01-26,1,0,{'default': 'Blackhawks'},{'default': 'Flames'},1,1,0,0,0,0,1,21,0,0,CGY,2,14:45,2022
 2022020765,CHI,R,2023-01-24,0,0,{'default': 'Blackhawks'},{'default': 'Canucks'},0,-1,0,0,0,0,1,20,0,0,VAN,0,14:08,2022
 2022020747,CHI,H,2023-01-22,0,0,{'default': 'Blackhawks'},{'default': 'Kings'},0,-1,0,0,0,0,0,17,0,0,LAK,0,14:31,2022
-2022020741,CHI,R,2023-01-21,1,2,{'default': 'Blackhawks'},{'default': 'Blues'},3,3,0,0,0,0,1,20,0,1,STL,0,14:44,2022
+2022020741,CHI,R,2023-01-21,1,2,{'default': 'Blackhawks'},{'default': 'Blues'},3,3,0,0,0,0,1,20,1,0,STL,0,14:44,2022
 2022020719,CHI,R,2023-01-19,0,0,{'default': 'Blackhawks'},{'default': 'Flyers'},0,0,0,0,0,0,0,18,0,0,PHI,0,16:18,2022
 2022020709,CHI,H,2023-01-17,0,0,{'default': 'Blackhawks'},{'default': 'Sabres'},0,-2,0,0,0,0,0,18,0,0,BUF,0,15:47,2022
 2022020687,CHI,H,2023-01-14,0,1,{'default': 'Blackhawks'},{'default': 'Kraken'},1,0,0,0,0,0,0,18,0,0,SEA,0,13:55,2022
@@ -281,4 +281,4 @@ gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonN
 2022020103,CHI,H,2022-10-25,0,1,{'default': 'Blackhawks'},{'default': 'Panthers'},1,0,0,0,0,0,0,23,0,0,FLA,2,17:49,2022
 2022020087,CHI,H,2022-10-23,1,0,{'default': 'Blackhawks'},{'default': 'Kraken'},1,-1,0,0,1,0,1,20,0,0,SEA,0,12:42,2022
 2022020072,CHI,H,2022-10-21,0,0,{'default': 'Blackhawks'},{'default': 'Red Wings'},0,2,0,0,0,0,1,23,0,0,DET,0,16:16,2022
-2022020038,CHI,R,2022-10-15,1,2,{'default': 'Blackhawks'},{'default': 'Sharks'},3,1,0,0,0,0,2,19,0,2,SJS,0,12:07,2022
+2022020038,CHI,R,2022-10-15,1,2,{'default': 'Blackhawks'},{'default': 'Sharks'},3,1,0,0,0,0,2,19,2,0,SJS,0,12:07,2022
