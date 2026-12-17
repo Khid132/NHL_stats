@@ -1,4 +1,4 @@
-gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonName,points,plusMinus,powerPlayGoals,powerPlayPoints,gameWinningGoals,otGoals,shots,shifts,shorthandedPoints,shorthandedGoals,opponentAbbrev,pim,toi,season
+gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonName,points,plusMinus,powerPlayGoals,powerPlayPoints,gameWinningGoals,otGoals,shots,shifts,shorthandedGoals,shorthandedPoints,opponentAbbrev,pim,toi,season
 2025021302,NYR,R,2026-04-15,1,1,{'default': 'Rangers'},{'default': 'Lightning'},2,1,1,1,0,0,3,25,0,0,TBL,0,21:42,2025
 2025021283,NYR,R,2026-04-13,0,0,{'default': 'Rangers'},{'default': 'Panthers'},0,0,0,0,0,0,2,20,0,0,FLA,0,21:26,2025
 2025021268,NYR,R,2026-04-11,0,0,{'default': 'Rangers'},{'default': 'Stars'},0,-1,0,0,0,0,1,24,0,0,DAL,0,21:22,2025
@@ -84,7 +84,7 @@ gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonN
 2024021287,NYR,R,2025-04-14,0,1,{'default': 'Rangers'},{'default': 'Panthers'},1,0,0,0,0,0,0,24,0,0,FLA,0,18:19,2024
 2024021266,NYR,R,2025-04-12,0,0,{'default': 'Rangers'},{'default': 'Hurricanes'},0,-4,0,0,0,0,1,24,0,0,CAR,0,19:48,2024
 2024021254,NYR,R,2025-04-10,1,1,{'default': 'Rangers'},{'default': 'Islanders'},2,2,0,0,0,0,3,24,0,0,NYI,0,17:36,2024
-2024021246,NYR,H,2025-04-09,0,4,{'default': 'Rangers'},{'default': 'Flyers'},4,-1,0,0,0,0,3,21,1,0,PHI,0,20:33,2024
+2024021246,NYR,H,2025-04-09,0,4,{'default': 'Rangers'},{'default': 'Flyers'},4,-1,0,0,0,0,3,21,0,1,PHI,0,20:33,2024
 2024021230,NYR,H,2025-04-07,1,0,{'default': 'Rangers'},{'default': 'Lightning'},1,-1,1,1,0,0,4,21,0,0,TBL,0,19:35,2024
 2024021209,NYR,R,2025-04-05,0,0,{'default': 'Rangers'},{'default': 'Devils'},0,-1,0,0,0,0,2,20,0,0,NJD,0,16:11,2024
 2024021192,NYR,H,2025-04-02,0,0,{'default': 'Rangers'},{'default': 'Wild'},0,-2,0,0,0,0,4,25,0,0,MIN,0,18:38,2024
@@ -98,18 +98,18 @@ gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonN
 2024021062,NYR,R,2025-03-15,0,1,{'default': 'Rangers'},{'default': 'Blue Jackets'},1,1,0,0,0,0,2,27,0,0,CBJ,0,18:59,2024
 2024021046,NYR,R,2025-03-13,0,0,{'default': 'Rangers'},{'default': 'Wild'},0,1,0,0,0,0,3,26,0,0,MIN,0,19:47,2024
 2024021031,NYR,R,2025-03-11,1,0,{'default': 'Rangers'},{'default': 'Jets'},1,0,1,1,0,0,3,24,0,0,WPG,0,20:39,2024
-2024021017,NYR,H,2025-03-09,0,2,{'default': 'Rangers'},{'default': 'Blue Jackets'},2,-1,0,0,0,0,4,23,2,0,CBJ,0,18:55,2024
+2024021017,NYR,H,2025-03-09,0,2,{'default': 'Rangers'},{'default': 'Blue Jackets'},2,-1,0,0,0,0,4,23,0,2,CBJ,0,18:55,2024
 2024021003,NYR,R,2025-03-08,1,0,{'default': 'Rangers'},"{'default': 'Senators', 'fr': 'Sénateurs'}",1,0,0,0,0,0,2,29,0,0,OTT,0,19:19,2024
 2024020983,NYR,H,2025-03-05,0,0,{'default': 'Rangers'},{'default': 'Capitals'},0,-2,0,0,0,0,1,29,0,0,WSH,0,25:44,2024
 2024020970,NYR,H,2025-03-03,0,0,{'default': 'Rangers'},{'default': 'Islanders'},0,2,0,0,0,0,4,26,0,0,NYI,0,20:22,2024
 2024020965,NYR,H,2025-03-02,0,2,{'default': 'Rangers'},{'default': 'Predators'},2,1,0,1,0,0,2,25,0,0,NSH,0,20:03,2024
-2024020945,NYR,H,2025-02-28,1,1,{'default': 'Rangers'},{'default': 'Maple Leafs'},2,1,0,0,0,0,3,28,1,0,TOR,2,24:44,2024
+2024020945,NYR,H,2025-02-28,1,1,{'default': 'Rangers'},{'default': 'Maple Leafs'},2,1,0,0,0,0,3,28,0,1,TOR,2,24:44,2024
 2024020925,NYR,R,2025-02-25,0,1,{'default': 'Rangers'},{'default': 'Islanders'},1,1,0,0,0,0,0,21,0,0,NYI,0,16:03,2024
 2024020907,NYR,R,2025-02-23,0,1,{'default': 'Rangers'},{'default': 'Penguins'},1,1,0,0,0,0,0,24,0,0,PIT,0,17:22,2024
 2024020895,NYR,R,2025-02-22,1,0,{'default': 'Rangers'},{'default': 'Sabres'},1,0,0,0,0,0,3,25,0,0,BUF,0,19:08,2024
 2024020882,NYR,R,2025-02-08,1,1,{'default': 'Rangers'},{'default': 'Blue Jackets'},2,0,0,0,0,0,3,25,0,0,CBJ,0,17:11,2024
 2024020871,NYR,H,2025-02-07,0,0,{'default': 'Rangers'},{'default': 'Penguins'},0,0,0,0,0,0,2,24,0,0,PIT,0,22:18,2024
-2024020859,NYR,H,2025-02-05,0,2,{'default': 'Rangers'},{'default': 'Bruins'},2,1,0,0,0,0,1,25,1,0,BOS,0,19:12,2024
+2024020859,NYR,H,2025-02-05,0,2,{'default': 'Rangers'},{'default': 'Bruins'},2,1,0,0,0,0,1,25,0,1,BOS,0,19:12,2024
 2024020839,NYR,H,2025-02-02,1,2,{'default': 'Rangers'},{'default': 'Golden Knights'},3,1,1,2,0,0,5,24,0,0,VGK,0,21:03,2024
 2024020827,NYR,R,2025-02-01,0,1,{'default': 'Rangers'},{'default': 'Bruins'},1,-1,0,1,0,0,4,27,0,0,BOS,0,20:10,2024
 2024020802,NYR,H,2025-01-28,0,0,{'default': 'Rangers'},{'default': 'Hurricanes'},0,-1,0,0,0,0,4,19,0,0,CAR,0,18:11,2024
@@ -151,7 +151,7 @@ gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonN
 2024020247,NYR,H,2024-11-12,0,0,{'default': 'Rangers'},{'default': 'Jets'},0,-4,0,0,0,0,3,20,0,0,WPG,0,20:20,2024
 2024020228,NYR,R,2024-11-09,0,1,{'default': 'Rangers'},{'default': 'Red Wings'},1,1,0,0,0,0,1,21,0,0,DET,0,18:10,2024
 2024020213,NYR,H,2024-11-07,0,0,{'default': 'Rangers'},{'default': 'Sabres'},0,-2,0,0,0,0,3,23,0,0,BUF,0,17:53,2024
-2024020185,NYR,H,2024-11-03,0,3,{'default': 'Rangers'},{'default': 'Islanders'},3,2,0,1,0,0,3,22,1,0,NYI,0,19:05,2024
+2024020185,NYR,H,2024-11-03,0,3,{'default': 'Rangers'},{'default': 'Islanders'},3,2,0,1,0,0,3,22,0,1,NYI,0,19:05,2024
 2024020170,NYR,H,2024-11-01,0,0,{'default': 'Rangers'},"{'default': 'Senators', 'fr': 'Sénateurs'}",0,0,0,0,0,0,2,24,0,0,OTT,0,18:19,2024
 2024020151,NYR,R,2024-10-29,0,1,{'default': 'Rangers'},{'default': 'Capitals'},1,-3,0,1,0,0,1,21,0,0,WSH,2,16:36,2024
 2024020128,NYR,H,2024-10-26,0,0,{'default': 'Rangers'},{'default': 'Ducks'},0,-1,0,0,0,0,3,20,0,0,ANA,0,15:07,2024
@@ -162,8 +162,8 @@ gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonN
 2024020045,NYR,H,2024-10-14,1,2,{'default': 'Rangers'},{'default': 'Red Wings'},3,2,0,1,0,0,5,21,0,0,DET,2,17:10,2024
 2024020030,NYR,H,2024-10-12,0,0,{'default': 'Rangers'},"{'default': 'Utah Hockey Club', 'fr': ""Club de hockey de l'Utah""}",0,-4,0,0,0,0,1,28,0,0,UTA,0,23:54,2024
 2024020007,NYR,R,2024-10-09,0,0,{'default': 'Rangers'},{'default': 'Penguins'},0,1,0,0,0,0,0,20,0,0,PIT,0,15:54,2024
-2023021292,NYR,H,2024-04-15,0,1,{'default': 'Rangers'},"{'default': 'Senators', 'fr': 'Sénateurs'}",1,2,0,0,0,0,3,23,1,0,OTT,0,18:37,2023
-2023021270,NYR,H,2024-04-13,0,1,{'default': 'Rangers'},{'default': 'Islanders'},1,1,0,0,0,0,8,29,1,0,NYI,0,23:17,2023
+2023021292,NYR,H,2024-04-15,0,1,{'default': 'Rangers'},"{'default': 'Senators', 'fr': 'Sénateurs'}",1,2,0,0,0,0,3,23,0,1,OTT,0,18:37,2023
+2023021270,NYR,H,2024-04-13,0,1,{'default': 'Rangers'},{'default': 'Islanders'},1,1,0,0,0,0,8,29,0,1,NYI,0,23:17,2023
 2023021257,NYR,H,2024-04-11,0,1,{'default': 'Rangers'},{'default': 'Flyers'},1,-1,0,1,0,0,1,21,0,0,PHI,0,17:42,2023
 2023021244,NYR,R,2024-04-09,0,1,{'default': 'Rangers'},{'default': 'Islanders'},1,0,0,1,0,0,4,20,0,0,NYI,0,16:08,2023
 2023021234,NYR,H,2024-04-07,2,1,{'default': 'Rangers'},{'default': 'Canadiens'},3,0,1,2,0,0,7,20,0,0,MTL,0,18:08,2023
@@ -172,7 +172,7 @@ gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonN
 2023021182,NYR,H,2024-04-01,0,1,{'default': 'Rangers'},{'default': 'Penguins'},1,-1,0,0,0,0,4,26,0,0,PIT,0,22:30,2023
 2023021168,NYR,R,2024-03-30,0,0,{'default': 'Rangers'},{'default': 'Coyotes'},0,0,0,0,0,0,1,24,0,0,ARI,0,17:28,2023
 2023021159,NYR,R,2024-03-28,0,0,{'default': 'Rangers'},{'default': 'Avalanche'},0,-1,0,0,0,0,3,29,0,0,COL,0,22:38,2023
-2023021137,NYR,H,2024-03-26,1,1,{'default': 'Rangers'},{'default': 'Flyers'},2,2,1,1,0,0,4,23,1,0,PHI,0,20:29,2023
+2023021137,NYR,H,2024-03-26,1,1,{'default': 'Rangers'},{'default': 'Flyers'},2,2,1,1,0,0,4,23,0,1,PHI,0,20:29,2023
 2023021119,NYR,H,2024-03-23,0,1,{'default': 'Rangers'},{'default': 'Panthers'},1,-1,0,1,0,0,4,24,0,0,FLA,0,18:28,2023
 2023021098,NYR,R,2024-03-21,1,1,{'default': 'Rangers'},{'default': 'Bruins'},2,2,0,0,0,0,3,24,0,0,BOS,0,16:53,2023
 2023021085,NYR,H,2024-03-19,0,0,{'default': 'Rangers'},{'default': 'Jets'},0,-1,0,0,0,0,2,23,0,0,WPG,0,21:56,2023
@@ -242,7 +242,7 @@ gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonN
 2023020053,NYR,H,2023-10-19,0,1,{'default': 'Rangers'},{'default': 'Predators'},1,0,0,1,0,0,3,24,0,0,NSH,0,20:48,2023
 2023020037,NYR,H,2023-10-16,0,1,{'default': 'Rangers'},{'default': 'Coyotes'},1,1,0,0,0,0,3,23,0,0,ARI,2,19:37,2023
 2023020022,NYR,R,2023-10-14,0,0,{'default': 'Rangers'},{'default': 'Blue Jackets'},0,-1,0,0,0,0,4,23,0,0,CBJ,0,18:44,2023
-2023020010,NYR,R,2023-10-12,0,3,{'default': 'Rangers'},{'default': 'Sabres'},3,2,0,1,0,0,1,23,1,0,BUF,0,15:30,2023
+2023020010,NYR,R,2023-10-12,0,3,{'default': 'Rangers'},{'default': 'Sabres'},3,2,0,1,0,0,1,23,0,1,BUF,0,15:30,2023
 2022021304,NYR,H,2023-04-13,0,1,{'default': 'Rangers'},{'default': 'Maple Leafs'},1,0,0,1,0,0,3,19,0,0,TOR,0,20:13,2022
 2022021275,NYR,H,2023-04-10,0,1,{'default': 'Rangers'},{'default': 'Sabres'},1,0,0,1,0,0,4,21,0,0,BUF,0,19:15,2022
 2022021263,NYR,R,2023-04-08,0,2,{'default': 'Rangers'},{'default': 'Blue Jackets'},2,2,0,0,0,0,2,18,0,0,CBJ,0,14:56,2022
@@ -263,7 +263,7 @@ gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonN
 2022021040,NYR,R,2023-03-11,0,1,{'default': 'Rangers'},{'default': 'Sabres'},1,0,0,1,0,0,1,19,0,0,BUF,0,17:44,2022
 2022021028,NYR,R,2023-03-09,0,0,{'default': 'Rangers'},{'default': 'Canadiens'},0,0,0,0,0,0,3,27,0,0,MTL,0,21:58,2022
 2022020991,NYR,R,2023-03-04,0,0,{'default': 'Rangers'},{'default': 'Bruins'},0,-2,0,0,0,0,0,27,0,0,BOS,0,20:57,2022
-2022020976,NYR,H,2023-03-02,0,2,{'default': 'Rangers'},"{'default': 'Senators', 'fr': 'Sénateurs'}",2,1,0,0,0,0,3,28,1,0,OTT,0,21:57,2022
+2022020976,NYR,H,2023-03-02,0,2,{'default': 'Rangers'},"{'default': 'Senators', 'fr': 'Sénateurs'}",2,1,0,0,0,0,3,28,0,1,OTT,0,21:57,2022
 2022020968,NYR,R,2023-03-01,1,0,{'default': 'Rangers'},{'default': 'Flyers'},1,0,1,1,0,0,2,22,0,0,PHI,0,20:08,2022
 2022020950,NYR,H,2023-02-26,1,1,{'default': 'Rangers'},{'default': 'Kings'},2,1,1,1,0,0,1,22,0,0,LAK,2,19:21,2022
 2022020937,NYR,R,2023-02-25,0,2,{'default': 'Rangers'},{'default': 'Capitals'},2,1,0,1,0,0,0,22,0,0,WSH,0,18:55,2022

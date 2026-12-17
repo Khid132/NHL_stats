@@ -1,4 +1,4 @@
-gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonName,points,plusMinus,powerPlayGoals,powerPlayPoints,gameWinningGoals,otGoals,shots,shifts,shorthandedPoints,shorthandedGoals,opponentAbbrev,pim,toi,season
+gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonName,points,plusMinus,powerPlayGoals,powerPlayPoints,gameWinningGoals,otGoals,shots,shifts,shorthandedGoals,shorthandedPoints,opponentAbbrev,pim,toi,season
 2025020242,VGK,H,2025-11-08,0,1,{'default': 'Golden Knights'},{'default': 'Ducks'},1,1,0,0,0,0,0,7,0,0,ANA,0,5:03,2025
 2025020225,VGK,H,2025-11-06,0,0,{'default': 'Golden Knights'},{'default': 'Lightning'},0,0,0,0,0,0,5,22,0,0,TBL,0,16:04,2025
 2025020210,VGK,H,2025-11-04,0,0,{'default': 'Golden Knights'},{'default': 'Red Wings'},0,0,0,0,0,0,3,20,0,0,DET,0,18:45,2025
@@ -70,7 +70,7 @@ gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonN
 2023021301,VGK,H,2024-04-16,0,0,{'default': 'Golden Knights'},{'default': 'Blackhawks'},0,0,0,0,0,0,1,18,0,0,CHI,2,15:26,2023
 2023021284,VGK,H,2024-04-14,2,0,{'default': 'Golden Knights'},{'default': 'Avalanche'},2,0,1,1,0,0,2,21,0,0,COL,0,15:35,2023
 2023021269,VGK,H,2024-04-12,1,0,{'default': 'Golden Knights'},{'default': 'Wild'},1,1,0,0,0,0,5,21,0,0,MIN,0,16:46,2023
-2023021253,VGK,R,2024-04-10,0,1,{'default': 'Golden Knights'},{'default': 'Oilers'},1,0,0,0,0,0,1,21,1,0,EDM,0,16:45,2023
+2023021253,VGK,R,2024-04-10,0,1,{'default': 'Golden Knights'},{'default': 'Oilers'},1,0,0,0,0,0,1,21,0,1,EDM,0,16:45,2023
 2023021238,VGK,R,2024-04-08,0,0,{'default': 'Golden Knights'},{'default': 'Canucks'},0,-1,0,0,0,0,3,23,0,0,VAN,0,18:40,2023
 2023021216,VGK,R,2024-04-05,1,1,{'default': 'Golden Knights'},{'default': 'Coyotes'},2,0,0,0,0,0,1,21,0,0,ARI,0,14:04,2023
 2023021196,VGK,H,2024-04-02,1,0,{'default': 'Golden Knights'},{'default': 'Canucks'},1,1,1,1,0,0,4,23,0,0,VAN,0,17:30,2023
@@ -186,7 +186,7 @@ gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonN
 2022020523,VGK,H,2022-12-21,0,1,{'default': 'Golden Knights'},{'default': 'Coyotes'},1,0,0,1,0,0,0,21,0,0,ARI,0,17:25,2022
 2022020507,VGK,H,2022-12-19,0,1,{'default': 'Golden Knights'},{'default': 'Sabres'},1,0,0,0,0,0,3,24,0,0,BUF,0,20:56,2022
 2022020494,VGK,H,2022-12-17,0,0,{'default': 'Golden Knights'},{'default': 'Islanders'},0,-3,0,0,0,0,0,20,0,0,NYI,0,17:39,2022
-2022020478,VGK,R,2022-12-15,0,2,{'default': 'Golden Knights'},{'default': 'Blackhawks'},2,2,0,0,0,0,1,20,1,0,CHI,0,15:30,2022
+2022020478,VGK,R,2022-12-15,0,2,{'default': 'Golden Knights'},{'default': 'Blackhawks'},2,2,0,0,0,0,1,20,0,1,CHI,0,15:30,2022
 2022020462,VGK,R,2022-12-13,1,1,{'default': 'Golden Knights'},{'default': 'Jets'},2,1,0,0,1,0,1,23,0,0,WPG,0,16:50,2022
 2022020447,VGK,H,2022-12-11,0,0,{'default': 'Golden Knights'},{'default': 'Bruins'},0,-1,0,0,0,0,1,21,0,0,BOS,0,19:48,2022
 2022020432,VGK,H,2022-12-09,0,0,{'default': 'Golden Knights'},{'default': 'Flyers'},0,0,0,0,0,0,2,23,0,0,PHI,0,19:04,2022
@@ -204,12 +204,12 @@ gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonN
 2022020256,VGK,H,2022-11-15,0,0,{'default': 'Golden Knights'},{'default': 'Sharks'},0,-1,0,0,0,0,1,21,0,0,SJS,0,17:53,2022
 2022020235,VGK,H,2022-11-12,0,1,{'default': 'Golden Knights'},{'default': 'Blues'},1,0,0,0,0,0,2,21,0,0,STL,0,17:40,2022
 2022020215,VGK,R,2022-11-10,0,0,{'default': 'Golden Knights'},{'default': 'Sabres'},0,-1,0,0,0,0,4,21,0,0,BUF,0,17:32,2022
-2022020201,VGK,R,2022-11-08,0,2,{'default': 'Golden Knights'},{'default': 'Maple Leafs'},2,2,0,0,0,0,2,22,1,0,TOR,0,17:50,2022
+2022020201,VGK,R,2022-11-08,0,2,{'default': 'Golden Knights'},{'default': 'Maple Leafs'},2,2,0,0,0,0,2,22,0,1,TOR,0,17:50,2022
 2022020184,VGK,R,2022-11-05,0,1,{'default': 'Golden Knights'},{'default': 'Canadiens'},1,0,0,0,0,0,2,21,0,0,MTL,0,15:21,2022
 2022020163,VGK,R,2022-11-03,0,1,{'default': 'Golden Knights'},"{'default': 'Senators', 'fr': 'Sénateurs'}",1,-2,0,1,0,0,0,20,0,0,OTT,0,17:08,2022
 2022020150,VGK,R,2022-11-01,0,1,{'default': 'Golden Knights'},{'default': 'Capitals'},1,0,0,0,0,0,2,22,0,0,WSH,0,18:05,2022
 2022020143,VGK,H,2022-10-30,0,0,{'default': 'Golden Knights'},{'default': 'Jets'},0,0,0,0,0,0,6,22,0,0,WPG,0,19:23,2022
-2022020121,VGK,H,2022-10-28,1,1,{'default': 'Golden Knights'},{'default': 'Ducks'},2,2,0,0,0,0,2,21,1,0,ANA,0,14:18,2022
+2022020121,VGK,H,2022-10-28,1,1,{'default': 'Golden Knights'},{'default': 'Ducks'},2,2,0,0,0,0,2,21,0,1,ANA,0,14:18,2022
 2022020107,VGK,R,2022-10-25,1,0,{'default': 'Golden Knights'},{'default': 'Sharks'},1,1,0,0,1,0,2,21,0,0,SJS,0,16:53,2022
 2022020096,VGK,H,2022-10-24,0,0,{'default': 'Golden Knights'},{'default': 'Maple Leafs'},0,0,0,0,0,0,0,21,0,0,TOR,0,18:59,2022
 2022020086,VGK,H,2022-10-22,0,0,{'default': 'Golden Knights'},{'default': 'Avalanche'},0,0,0,0,0,0,1,22,0,0,COL,0,19:10,2022

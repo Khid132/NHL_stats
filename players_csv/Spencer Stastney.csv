@@ -1,4 +1,4 @@
-gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonName,points,plusMinus,powerPlayGoals,powerPlayPoints,gameWinningGoals,otGoals,shots,shifts,shorthandedPoints,shorthandedGoals,opponentAbbrev,pim,toi,season
+gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonName,points,plusMinus,powerPlayGoals,powerPlayPoints,gameWinningGoals,otGoals,shots,shifts,shorthandedGoals,shorthandedPoints,opponentAbbrev,pim,toi,season
 2025021089,EDM,H,2026-03-19,0,0,{'default': 'Oilers'},{'default': 'Panthers'},0,0,0,0,0,0,0,20,0,0,FLA,2,13:23,2025
 2025021073,EDM,H,2026-03-17,0,0,{'default': 'Oilers'},{'default': 'Sharks'},0,-1,0,0,0,0,0,22,0,0,SJS,0,16:24,2025
 2025021061,EDM,H,2026-03-15,0,0,{'default': 'Oilers'},{'default': 'Predators'},0,0,0,0,0,0,0,21,0,0,NSH,0,13:45,2025
@@ -57,7 +57,7 @@ gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonN
 2025020156,NSH,H,2025-10-28,0,0,{'default': 'Predators'},{'default': 'Lightning'},0,-3,0,0,0,0,0,23,0,0,TBL,2,16:29,2025
 2025020145,NSH,H,2025-10-26,1,0,{'default': 'Predators'},{'default': 'Stars'},1,0,0,0,0,0,2,21,0,0,DAL,0,15:31,2025
 2025020137,NSH,H,2025-10-25,0,1,{'default': 'Predators'},{'default': 'Kings'},1,1,0,0,0,0,2,21,0,0,LAK,0,17:36,2025
-2025020118,NSH,H,2025-10-23,0,1,{'default': 'Predators'},{'default': 'Canucks'},1,2,0,0,0,0,0,22,1,0,VAN,0,14:38,2025
+2025020118,NSH,H,2025-10-23,0,1,{'default': 'Predators'},{'default': 'Canucks'},1,2,0,0,0,0,0,22,0,1,VAN,0,14:38,2025
 2025020105,NSH,H,2025-10-21,0,1,{'default': 'Predators'},{'default': 'Ducks'},1,0,0,0,0,0,1,22,0,0,ANA,0,17:17,2025
 2025020084,NSH,R,2025-10-18,0,0,{'default': 'Predators'},{'default': 'Jets'},0,0,0,0,0,0,1,20,0,0,WPG,0,14:56,2025
 2025020062,NSH,R,2025-10-16,0,0,{'default': 'Predators'},{'default': 'Canadiens'},0,0,0,0,0,0,1,19,0,0,MTL,0,13:36,2025
@@ -112,7 +112,7 @@ gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonN
 2022021305,NSH,H,2023-04-13,0,0,{'default': 'Predators'},{'default': 'Wild'},0,1,0,0,0,0,1,23,0,0,MIN,0,18:15,2022
 2022021282,NSH,R,2023-04-10,0,0,{'default': 'Predators'},{'default': 'Flames'},0,1,0,0,0,0,0,20,0,0,CGY,0,16:03,2022
 2022021264,NSH,R,2023-04-08,0,0,{'default': 'Predators'},{'default': 'Jets'},0,-1,0,0,0,0,0,19,0,0,WPG,0,18:38,2022
-2022021250,NSH,H,2023-04-06,0,2,{'default': 'Predators'},{'default': 'Hurricanes'},2,2,0,0,0,0,0,22,1,0,CAR,0,19:25,2022
+2022021250,NSH,H,2023-04-06,0,2,{'default': 'Predators'},{'default': 'Hurricanes'},2,2,0,0,0,0,0,22,0,1,CAR,0,19:25,2022
 2022021235,NSH,H,2023-04-04,0,0,{'default': 'Predators'},{'default': 'Golden Knights'},0,1,0,0,0,0,3,21,0,0,VGK,0,17:47,2022
 2022021227,NSH,R,2023-04-03,0,0,{'default': 'Predators'},{'default': 'Stars'},0,0,0,0,0,0,1,25,0,0,DAL,0,18:40,2022
 2022021204,NSH,H,2023-04-01,0,0,{'default': 'Predators'},{'default': 'Blues'},0,0,0,0,0,0,3,19,0,0,STL,0,13:16,2022

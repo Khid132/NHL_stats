@@ -1,4 +1,4 @@
-gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonName,points,plusMinus,powerPlayGoals,powerPlayPoints,gameWinningGoals,otGoals,shots,shifts,shorthandedPoints,shorthandedGoals,opponentAbbrev,pim,toi,season
+gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonName,points,plusMinus,powerPlayGoals,powerPlayPoints,gameWinningGoals,otGoals,shots,shifts,shorthandedGoals,shorthandedPoints,opponentAbbrev,pim,toi,season
 2025021305,CHI,H,2026-04-15,0,0,{'default': 'Blackhawks'},{'default': 'Sharks'},0,0,0,0,0,0,0,24,0,0,SJS,0,17:51,2025
 2025021288,CHI,H,2026-04-13,0,0,{'default': 'Blackhawks'},{'default': 'Sabres'},0,-1,0,0,0,0,0,17,0,0,BUF,0,17:35,2025
 2025021266,CHI,H,2026-04-11,0,0,{'default': 'Blackhawks'},{'default': 'Blues'},0,-1,0,0,0,0,0,9,0,0,STL,0,7:24,2025
@@ -72,7 +72,7 @@ gameId,teamAbbrev,homeRoadFlag,gameDate,goals,assists,commonName,opponentCommonN
 2024021240,CHI,R,2025-04-08,0,0,{'default': 'Blackhawks'},{'default': 'Penguins'},0,-1,0,0,0,0,1,22,0,0,PIT,0,14:43,2024
 2024021227,CHI,H,2025-04-06,1,0,{'default': 'Blackhawks'},{'default': 'Penguins'},1,1,0,0,0,0,4,21,1,1,PIT,0,16:00,2024
 2024021207,CHI,R,2025-04-04,1,1,{'default': 'Blackhawks'},{'default': 'Capitals'},2,1,0,0,0,0,3,23,0,0,WSH,2,16:15,2024
-2024021195,CHI,H,2025-04-02,0,1,{'default': 'Blackhawks'},{'default': 'Avalanche'},1,1,0,0,0,0,1,25,1,0,COL,0,17:17,2024
+2024021195,CHI,H,2025-04-02,0,1,{'default': 'Blackhawks'},{'default': 'Avalanche'},1,1,0,0,0,0,1,25,0,1,COL,0,17:17,2024
 2024021173,CHI,H,2025-03-30,0,0,{'default': 'Blackhawks'},"{'default': 'Utah Hockey Club', 'fr': ""Club de hockey de l'Utah""}",0,-1,0,0,0,0,5,17,0,0,UTA,0,17:18,2024
 2024021157,CHI,H,2025-03-28,0,0,{'default': 'Blackhawks'},{'default': 'Golden Knights'},0,-1,0,0,0,0,2,19,0,0,VGK,0,16:28,2024
 2024021140,CHI,H,2025-03-26,1,0,{'default': 'Blackhawks'},{'default': 'Devils'},1,-1,0,0,0,0,4,21,0,0,NJD,0,21:10,2024
